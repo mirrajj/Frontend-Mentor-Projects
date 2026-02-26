@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mortgage-repayment-calculator</title>
+  </head>
+  <body>
+    <div style="min-height: 100vh;" class="flex flex-center">
+      <div class="form-container">
+        <!-- <div class="container"> -->
+          <form action="" class="form">
+            <h1 class="text-primary-heading">Mortgage Calculator</h1>
+            <button class="reset" type="reset">Clear All</button>
+
+            <div class="input-box flex flex-column">
+              <label for="amount">Mortgage Amount</label>
+              <div class="flex align-center input-container">
+                <span class="amount">$</span>
+                <input class="input input-amount" type="number" name="amount" id="amount" placeholder="">
+              </div>
+              <span class="error-state hidden amount-err">This field is required</span>
+            </div>
+
+            <div class="input-box flex flex-column">
+              <label for="">Mortgage Term</label>
+              <div class="flex align-center input-container">
+                <input class="input input-term" type="number" placeholder="">
+                <span class="term">years</span>
+              </div>
+              <span class="error-state hidden term-err">This field is required</span>
+            </div>
+
+            <div class="input-box flex flex-column">
+              <label for="">Interest Rate</label>
+              <div class="flex align-center input-container">
+                <input class="input input-rate" type="number" placeholder="">
+                <span class="rate">%</span>
+              </div>
+              <span class="error-state hidden rate-err">This field is required</span>
+            </div>
+
+            <div class="input-box flex flex-column">
+              <label for="">Mortgage Type</label>
+              <label for="repayment">
+                <input type="radio" name="mortgage-type" id="repayment" class="hidden">
+                Repayment
+              </label>
+              
+              <label for="interest">
+                <input type="radio" name="mortgage-type" id="interest" class="hidden">
+                Interest Only
+              </label>
+              <span class="error-state hidden type-err">This field is required</span>
+            </div>
+            <button class="button">
+              <img src="/assets/images/icon-calculator.svg" alt="calculator icon">
+              Calculate Repayments
+            </button>
+          </form>
+        <!-- </div> -->
+
+          <!-- <div class="container"> -->
+            <footer class="footer text-center">
+              <!-- <div class="container flex flex-column flex-center"> -->
+                <div>
+                  <img src="/assets/images/illustration-empty.svg" alt="">
+                </div>
+                <h2>Results shown here</h2>
+                <p class="text-label" style="max-width: 30ch; color: var(--clr-slate-300); margin-top: var(--size-300);">Complete the forms and click "calculate repayments" to see what your monthly repayments would be.</p>
+              <!-- </div> -->
+            </footer>
+          <!-- </div> -->
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

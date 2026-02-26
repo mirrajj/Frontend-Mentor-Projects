@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ticket-generating-app</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <img src="/assets/images/logo-full.svg" alt="logo">
+      </header>
+      <main>
+        <div class="form-state">
+          <div class="title">
+            <h1 class="text-center">Your Journey to Coding  Conf 2025 Starts Here!</h1>
+            <p class="text-center">Secure your spot at the next year's biggest coding conference</p>
+          </div>
+          <div>
+            <form action="">
+              <div class="input-box space-md">
+
+                <label for="">Upload Avatar</label>
+                <label for="avatar" class="block text-center avatar" tabindex="0">Drag and drop or click to upload
+
+                  <div  class="btn-container text-sm flex hidden">
+                    <button class="img_delete button" type="button">Delete image</button>
+                    <button class="img_change button" type="button">Change image</button>
+                  </div>
+        
+                </label>
+
+                
+                <img src="/assets/images/icon-upload.svg" alt="upload" class="preview">
+                <input type="file" class="input hidden" id="avatar" placeholder="Drag and Drop or Click to upload" name="avatar">
+                <p class="error file_error hidden">File too large, please upload a photo under 500KB</p>
+             
+              </div>
+              <div class="input-box space-md">
+                <label for="" class="block text-left">Full Name</label>
+                <input type="text" class="input" id="name">
+                
+              </div>
+              <div class="input-box space-md">
+                <label for="" class="block text-left">Email Address</label>
+                <input type="text" class="input" placeholder="example@email.com" id="email">
+                <p class="error email_error hidden">Please enter a valid email address</p>
+              </div>
+              <div class="input-box space-md">
+                <label for="" class="block text-left">Github Username</label>
+                <input type="text" class="input" placeholder="@yourusername" id="username">
+              </div>
+              <div class="input-box space-md">
+                <button class="input button">Generate My Ticket</button>
+              </div>
+            </form>
+          </div>
+        </div>
+  
+        <div class="space-lg ticket hidden">
+          <div class="heading">
+            <h1 class="text-primary-heading text-center">Congrats <span class="info__name text-color"></span>!, your ticket is ready</h1>
+            <p class="space-lg text-center" style="padding-inline: var(--size-700);">We've emailed your ticket <span class="info__email"></span> and will send updates in the run up to the event</p>
+          </div>
+          <div class="space-lg ticket-container">
+            <div class="ticket-card info flex">
+              <div>
+                <img src="/assets/images/logo-full.svg" alt="">
+                <p class="text-sm info__date ">new Date</p>
+              </div>
+
+              <div class="personal-info flex space-md">
+                <img src="" alt="avatar" class="info__avatar">
+                <div style="align-self: end;">
+                  <p class="info__name">Name</p>
+                  <p class="text-sm info__username">Username</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

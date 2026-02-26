@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>weather-app</title>
+</head>
+
+<body>
+  <div class="container">
+    <nav class="primary-nav flex">
+      <!-- <div> -->
+        <img src="/assets/images/logo.svg" alt="logo" class="logo">
+      <!-- </div> -->
+      <button class="button flex-center" data-dropdown = 'false'>
+        <img src="/assets/images/icon-units.svg" alt="settings icon">
+        <span>Units</span>
+        <img src="assets/images/icon-dropdown.svg" alt="dropdown icon">
+      </button>
+      <div class="toggle hidden" data-visible="true">
+        <h3>Switch to  Imperial</h3>
+        <div>
+          <h5 class="padding-y-sm">Temperature</h5>
+          <div class="temperature-wrapper">
+            <input type="radio" class="temperature" id="celcius" name="temperature">
+            <label for="celcius" class="temperature-label">
+              Celcius
+            </label>
+          </div>
+          <div class="temperature-wrapper">
+            <input type="radio" class="temperature-imperial" id="fahrenheit" name="temperature">
+            <label for="fahrenheit" class="temperature-imperial-label">
+              Fahrenheit
+            </label>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="padding-y-sm">Wind Speed</h5>
+          <div class="wind-wrapper">
+            <input type="radio" name="wind-speed" class="wind" id="km/h">
+            <label for="km/h" class="wind-label">km/h</label>
+          </div>
+          <div class="wind-wrapper">
+            <input type="radio" name="wind-speed" class="wind" id="mph">
+            <label for="mph" class="wind-label">mph</label>
+          </div>
+          <!-- <p tab-index="0" data-clicked="false">km/h</p>
+          <p tab-index="0" data-clicked="false">mph</p> -->
+        </div>
+
+        <div>
+          <h5 class="padding-y-sm">Precipitation</h5>
+          <div class="precipitation-wrapper">
+            <input type="radio" name="precipitation" class="precipitation" id="mm">
+            <label for="mm" class="precipitation-label">Millimeters (mm)</label>
+          </div>
+          <div class="precipitation-wrapper">
+            <input type="radio" name="precipitation" class="precipitation" id="inch">
+            <label for="inch" class="precipitation-label">Inches (inch)</label>
+          </div>
+          <!-- <p tab-index="0" data-clicked="true">Millimeters (mm)</p>
+          <p tab-index="0" data-clicked="false">Inches (inch)</p> -->
+        </div>
+
+      </div>
+    </nav>
+    <main>
+      <h1 class="text-center text-primary-heading heading">How's the sky looking today?</h1>
+      <form action="" class="flex search">
+        <input type="text" placeholder="search for a place" id="search">
+        <button class="button">Search</button>
+      </form>
+  
+      <div class="forecast flex" data-loading="true" >
+
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
